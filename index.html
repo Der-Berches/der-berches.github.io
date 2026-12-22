@@ -39,7 +39,7 @@ nav a:first-child{margin-right:auto}#folio{font-weight:400;min-width:92px;text-a
 #intro strong{font:700 15px/1.6 var(--sans);padding-bottom:14px;border-bottom:1px solid;width:max-content;max-width:100%}
 #intro q{font:italic clamp(19px,2.05vw,29px)/1.32 var(--serif)}
 .ic{display:flex;gap:6px;margin-left:-11px}.ic a{display:grid;place-items:center;width:44px;height:44px;transition:transform .25s}.ic a:hover{transform:translateY(-4px)}.ic img{width:22px;height:22px}
-@media(max-width:760px){#cover{--pw:min(92vw,460px);--top:96px}#cover i{top:62px}#intro{position:static;width:auto;background:var(--sand);color:#141413;padding:26px var(--g) 28px;border-top:1px solid #141413}#intro q{font-size:23px}nav{gap:16px}#folio{display:none}}
+@media(max-width:760px){#cover{--pw:min(92vw,460px);--top:96px}#cover i{top:62px}#intro{position:static;width:auto;background:var(--sand);color:#141413;padding:26px var(--g) 28px}#intro q{font-size:23px}nav{gap:16px}#folio{display:none}}
 </style>
 <nav aria-label="Main"><a href="#cover">Christian Bergmann</a><a href="#work">Work</a><a href="#practice">Practice</a><a href="#contact">Contact</a><span id="folio" aria-hidden="true">Plate I / III</span></nav>
 <header>
@@ -53,7 +53,7 @@ nav a:first-child{margin-right:auto}#folio{font-weight:400;min-width:92px;text-a
 </header>
 
 <style>
-header{position:relative}
+header{position:relative;background:var(--sand)}
 #facts{padding:clamp(36px,5vw,72px) var(--g) clamp(48px,6vw,90px)}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(18px,4vw,64px)}
 .num{font:400 clamp(46px,8.5vw,124px)/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
@@ -256,7 +256,7 @@ if(calm){pos=1;put()}else loop(svg,dt=>{if(!way.length)return;pos+=dt/800;if(pos
 const now=2027,J=[['Sparrow','Founder & Developer',2025.92,now,'Kotlin,Kotlin Multiplatform,Compose Multiplatform,Room,Ktor,Koin,Coroutines,libsodium,Docker,PostgreSQL,Redis,GitHub Actions,detekt,Classifier training,On-device embeddings,Semantic search,Whisper,ML Kit,Claude with custom skills'],
 ['Audi Business Innovation','Application Architect',2023.75,now,'Android,Android Automotive,Kotlin,Compose,Kotlin Multiplatform,Ktor,Retrofit,Room,Koin,Hilt,Coroutines,Gemini,Firebase,Google Services,Adobe Analytics'],
 ['ryd','Lead Software Developer',2020.42,2023.83,'Android,Kotlin,Java,Swift,Compose,Kotlin Multiplatform,Ktor,Koin,Dagger,Bitrise,Firebase,Google Services,Adobe Analytics'],
-['HUK-COBURG, lead','Lead Software Developer',2018.25,2020.5,'Android,Kotlin,Java,Xamarin,Clean Architecture,Dagger,Retrofit,Firebase,Google Services,Adobe Analytics'],
+['HUK-COBURG','Lead Software Developer',2018.25,2020.5,'Android,Kotlin,Java,Xamarin,Clean Architecture,Dagger,Retrofit,Firebase,Google Services,Adobe Analytics'],
 ['HUK-COBURG','Software Developer',2016.58,2018.25,'Android'],['Dell Software','Software Solutions Consultant',2015.75,2016.67,'Android'],['ecsec','IT Consultant',2014.5,2015.75,'Android'],['Fraunhofer IIS','Research Assistant',2013.92,2014.42,'Android']].map(j=>({n:j[0],r:j[1],a:j[2],b:j[3],t:j[4].split(',')}));
 const lo=2013.5,at=y=>(y-lo)/(now-lo)*100,tl=$('#tl');
 tl.innerHTML=J.map(j=>`<div class="row"><div><b>${j.n}</b><small>${j.r.replace('&','&amp;')}</small></div><div class="bar"><i style="left:${at(j.a)}%;width:${at(j.b)-at(j.a)}%"></i></div></div>`).join('')+`<div class="row"><div></div><div class="axis">${[2014,2017,2020,2023,2026].map(y=>`<span style="left:${at(y)}%">${y}</span>`).join('')}</div></div>`;
@@ -265,7 +265,7 @@ $('#sk').innerHTML=Object.entries(K).map(([h,v])=>`<div><h3>${h}</h3><div class=
 const rows=$$('#tl .row'),tell=$('#tell'),start=tell.textContent;
 $('#sk').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true',s=b.textContent;
   $$('#sk button').forEach(x=>x.setAttribute('aria-pressed',x===b&&on));tl.classList.toggle('f',on);const h=J.filter(j=>j.t.includes(s));
-  rows.forEach((r,i)=>r.classList.toggle('hit',!J[i]||(on&&J[i].t.includes(s))));tell.textContent=on?`${s}: ${h.map(j=>j.n).join('; ')}`:start;});
+  rows.forEach((r,i)=>r.classList.toggle('hit',!J[i]||(on&&J[i].t.includes(s))));tell.textContent=on?`${s}: ${[...new Set(h.map(j=>j.n))].join(', ')}`:start;});
 if(!calm){const bio=new IntersectionObserver(e=>{if(e[0].isIntersecting){bio.disconnect();$$('.bar i').forEach((i,k)=>i.animate([{transform:'scaleX(0)'},{transform:'none'}],{duration:800,delay:(7-k)*70,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}))}},{threshold:.15});bio.observe(tl)}
 // the address is put together here, so it is not written out on the page
 $$('.mail').forEach(a=>a.href='mailto:'+['christian.bergmann','kunstadt.de'].join('@'));
