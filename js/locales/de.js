@@ -1,6 +1,6 @@
 export default {
   'nav.work': 'Projekte',
-  'nav.practice': 'Können',
+  'nav.practice': 'Erfahrung',
   'nav.contact': 'Kontakt',
   'nav.plate': 'Tafel {number} / III',
 
