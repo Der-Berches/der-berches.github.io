@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Christian Bergmann</title>
+<meta name="description" content="Christian Bergmann, application architect, senior Android engineer and technical lead.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://der-berches.github.io/">
+<meta property="og:type" content="website"><meta property="og:title" content="Christian Bergmann"><meta property="og:description" content="Application architect, senior Android engineer and technical lead."><meta property="og:url" content="https://der-berches.github.io/"><meta property="og:image" content="https://der-berches.github.io/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Tinos;font-weight:400;font-style:normal;font-display:swap;src:url(tinos-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Tinos;font-weight:400;font-style:italic;font-display:swap;src:url(tinos-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Tinos;font-weight:700;font-style:normal;font-display:swap;src:url(tinos-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Arimo;font-weight:400;font-style:normal;font-display:swap;src:url(arimo-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Arimo;font-weight:700;font-style:normal;font-display:swap;src:url(arimo-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#181816);--ink:light-dark(#141413,#f1eee6);--soft:light-dark(#5c5952,#b3aea2);--line:light-dark(#c8c5bc,#45433e);--sand:#b9b3a5;--pale:#e3dfd4;--black:#141413;--g:max(5.5vw,20px);--serif:Tinos,"Times New Roman",serif;--sans:Arimo,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--serif);overflow-x:clip}
+img{max-width:100%}h1,h2,h3,p{margin:0}a{color:inherit}
+h2{font:400 clamp(34px,4.6vw,60px)/1.04 var(--serif);letter-spacing:-.02em}
+.lab{font:700 14px/1.4 var(--sans);color:var(--soft)}
+:focus-visible{outline:3px solid #141413;outline-offset:3px;box-shadow:0 0 0 3px #faf9f6}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;gap:22px;align-items:center;height:52px;padding:0 var(--g);font:700 14px var(--sans);color:#141413;transition:background .3s,color .3s}nav.on{background:#141413;color:#f1eee6}nav.on :focus-visible{outline-color:#f1eee6;box-shadow:none}
+nav a{text-decoration:none;padding:14px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a:first-child{margin-right:auto}#folio{font-weight:400;min-width:92px;text-align:right}
+#cover{--fs:23.4vw;--top:clamp(96px,7.9vw,116px);--pw:min(57vw,600px,max(58vh,400px));--pt:calc(var(--top) + var(--fs)*.615);position:relative;background:var(--sand);color:#141413;overflow:hidden;height:calc(var(--pt) + var(--pw)*1.085)}
+#cover h1{position:absolute;top:0;left:0;right:0;font-weight:400}
+#cover i{position:absolute;top:58px;left:calc(var(--g) + 4px);font-size:clamp(26px,4.4vw,60px);line-height:1}
+#cover b{position:absolute;top:var(--top);left:calc(var(--g) - .035em);font:400 var(--fs)/.8 var(--serif);letter-spacing:-.045em;color:#faf9f6;white-space:nowrap;will-change:transform}
+#cover b span{display:inline-block;animation:up 1s cubic-bezier(.16,1,.3,1) backwards;animation-delay:calc(var(--i)*55ms)}
+@keyframes up{from{transform:translateY(.42em)}}
+#me{position:absolute;right:0;bottom:0;width:var(--pw);height:auto;display:block;transform-origin:60% 100%;will-change:transform;animation:in 1.2s cubic-bezier(.16,1,.3,1) backwards}
+@keyframes in{from{transform:translateY(9%)}}
+#intro{position:absolute;left:var(--g);bottom:34px;width:min(34vw,410px);display:grid;gap:18px}
+#intro strong{font:700 15px/1.6 var(--sans);padding-bottom:14px;border-bottom:1px solid;width:max-content;max-width:100%}
+#intro q{font:italic clamp(19px,2.05vw,29px)/1.32 var(--serif)}
+.ic{display:flex;gap:6px;margin-left:-11px}.ic a{display:grid;place-items:center;width:44px;height:44px;transition:transform .25s}.ic a:hover{transform:translateY(-4px)}.ic img{width:22px;height:22px}
+@media(max-width:760px){#cover{--pw:min(92vw,460px);--top:96px}#cover i{top:62px}#intro{position:static;width:auto;background:var(--sand);color:#141413;padding:26px var(--g) 28px;border-top:1px solid #141413}#intro q{font-size:23px}nav{gap:16px}#folio{display:none}}
+</style>
+<nav aria-label="Main"><a href="#cover">Christian Bergmann</a><a href="#work">Work</a><a href="#practice">Practice</a><a href="#contact">Contact</a><span id="folio" aria-hidden="true">Plate I / III</span></nav>
+<header>
+<div id="cover">
+<h1 aria-label="Christian Bergmann"><i aria-hidden="true">Christian</i><b id="mast" aria-hidden="true"><span style="--i:0">B</span><span style="--i:1">e</span><span style="--i:2">r</span><span style="--i:3">g</span><span style="--i:4">m</span><span style="--i:5">a</span><span style="--i:6">n</span><span style="--i:7">n</span></b></h1>
+<img id="me" src="portrait.webp" width="1000" height="1085" alt="Black and white portrait of Christian Bergmann in a black cap and a light T-shirt">
+</div>
+<div id="intro"><strong>Application Architect<br>Senior Android Engineer<br>Technical Lead</strong>
+<q>I work where architecture meets implementation: shaping software systems, making technical decisions and staying close enough to the code to build them.</q>
+<div class="ic"><a href="https://github.com/cbgm" aria-label="GitHub"><img src="github.png" alt=""></a><a href="https://www.linkedin.com/in/christian-b-a204b223b" aria-label="LinkedIn"><img src="linkedin.png" alt=""></a><a href="#contact" class="mail" aria-label="Email"><img src="mail.png" alt=""></a></div></div>
+</header>
+
+<style>
+header{position:relative}
+#facts{padding:clamp(36px,5vw,72px) var(--g) clamp(48px,6vw,90px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(18px,4vw,64px)}
+.num{font:400 clamp(46px,8.5vw,124px)/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#facts .r{border-top:1px solid var(--line);margin-top:clamp(28px,4vw,52px);padding-top:22px}
+#facts h3{font:700 17px/1.3 var(--sans);margin-bottom:8px}#facts .r p{color:var(--soft);max-width:34ch}
+@media(max-width:600px){#facts .r{grid-template-columns:1fr}}
+</style>
+<section id="facts" aria-label="At a glance">
+<div class="three"><div><div class="num" data-n="13">13+</div><div class="lab">Years in software</div></div><div><div class="num" data-n="8">8+</div><div class="lab">Years in leadership</div></div><div><div class="num" data-n="3">3</div><div class="lab">Core industries</div></div></div>
+<div class="three r"><div><h3>Systems</h3><p>Architecture, distributed systems, clean boundaries and long-term maintainability.</p></div><div><h3>Products</h3><p>Mobile applications, SDKs, cross-platform development and product delivery.</p></div><div><h3>People</h3><p>Technical leadership, mentoring, collaboration and engineering quality.</p></div></div>
+</section>
+
+<style>
+.sheet{--c:var(--bg);--t:var(--ink);--m:var(--soft);background:var(--c);color:var(--t);padding:clamp(64px,8vh,96px) var(--g) clamp(40px,6vh,72px);display:grid;align-content:center;border-top:1px solid var(--line)}
+.in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px clamp(28px,6vw,96px);align-items:center;max-width:1320px;width:100%;margin:auto;transform-origin:50% 0}
+.sheet h3{font:400 clamp(48px,8.6vw,132px)/.9 var(--serif);letter-spacing:-.04em;margin:8px 0 18px -.03em}
+.sheet h4{font:italic 400 clamp(23px,2.4vw,34px)/1.15 var(--serif);margin:0 0 6px}
+.sheet p{max-width:60ch;text-wrap:pretty;font-size:clamp(17px,1.35vw,20px);line-height:1.5}.sheet p+p{margin-top:12px}
+.when{font:400 15px/1.5 var(--sans);color:var(--m)}.tech{font:400 14px/1.7 var(--sans)!important;color:var(--m);margin-top:18px!important}
+.sheet+.sheet h3{font-size:clamp(64px,11vw,180px);margin:.04em 0 .14em -.04em}#work h4{margin-bottom:12px}
+.blk{--c:#141413;--t:#f1eee6;--m:#aaa598;border-color:#141413}.snd{--c:#b9b3a5;--t:#141413;--m:#3d3b37;border-color:#141413}.pal{--c:#e3dfd4;--t:#141413;--m:#5c5952;border-color:#141413}
+#workhead{padding:clamp(20px,3vw,40px) var(--g) clamp(30px,4vw,56px);display:flex;flex-wrap:wrap;gap:12px 48px;align-items:end;justify-content:space-between}#workhead p{max-width:46ch;color:var(--soft)}
+#net{width:100%;height:auto;display:block;touch-action:manipulation}#net text{font:400 15px Arimo,Arial,sans-serif;fill:#aaa598}
+#net .n{cursor:pointer}#net .n circle{fill:#141413;stroke:#f1eee6;stroke-width:2;transition:fill .3s,stroke .3s,r .3s}#net .n:hover circle{fill:#3a3934}#net .n.on circle{fill:#b9b3a5;stroke:#b9b3a5}#net .n.off circle{fill:#141413;stroke:#6b6860;stroke-dasharray:4 5}
+#net .hit{fill:transparent!important;stroke:none!important}#net line{stroke:#4a4843;stroke-width:1.5;transition:stroke .3s,opacity .3s}#net line.on{stroke:#b9b3a5;stroke-width:3}#net line.off{opacity:.25}
+.say{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;font:400 15px/1.4 var(--sans);color:var(--m);margin-top:14px;min-height:44px}.cue{font:italic 26px/1.2 var(--serif);color:var(--t)}
+.pic{width:100%;height:auto;display:block}.pic text{font:400 15px Arimo,Arial,sans-serif;fill:#aaa598}.pic .d{font-size:17px;fill:#141413;font-weight:700}.pic .d.s{font-size:14px;font-weight:400}
+#fuel{overflow:hidden}#drive{touch-action:pan-y;cursor:ew-resize}#steer{flex:1 1 200px;max-width:320px;height:44px;accent-color:#b9b3a5;margin:0}
+.btn{font:700 15px var(--sans);min-height:44px;padding:0 18px;border:1.5px solid;background:none;color:inherit;border-radius:0;cursor:pointer}.sheet .btn{color:var(--t)}.btn:disabled{cursor:default}.btn:hover{background:var(--t);color:var(--c)}
+.sheet :focus-visible{outline-color:currentColor;box-shadow:none}#net .n:focus{outline:none;box-shadow:none}#net .n:focus-visible circle:first-child{stroke:#fff;stroke-width:5}
+@media(min-width:900px) and (min-height:700px){.sheet{position:sticky;top:0;min-height:100vh}}
+@media(max-width:820px){.in{grid-template-columns:1fr}.sheet.sheet h3{font-size:clamp(56px,19vw,150px)}}
+</style>
+<section id="work">
+<div id="workhead"><h2>Work people can understand.</h2><p>Each entry presents the product first, then the work delivered. Technologies are a selection.</p></div>
+
+<article class="sheet blk"><div class="in"><div>
+<div class="when">12/2025 to today, independent product</div><h3>Sparrow</h3><h4>Founder &amp; Developer</h4>
+<p>A privacy-focused messenger for end-to-end encrypted conversations, without depending on one central service provider.</p>
+<p>Designing and building the product end to end: decentralized identity, secure message delivery, and community-node discovery and failover. Trained an on-device classifier that warns about risky messages. Public beta released.</p>
+<p class="tech">Kotlin Multiplatform, Compose Multiplatform, Room, Ktor, Koin, libsodium, Docker, PostgreSQL, Redis, Python, MediaPipe, Whisper</p>
+<p><a href="https://github.com/cbgm/Sparrow">Sparrow on GitHub</a></p></div>
+<div><svg id="net" viewBox="0 0 640 430" role="group" aria-label="Simplified message network. Select a node to take it offline."></svg>
+<div class="say"><span id="say" aria-live="polite">Tap a node to take it offline.</span><button class="btn" id="reset">Restore all nodes</button></div></div></div></article>
+
+<article class="sheet snd"><div class="in"><div>
+<div class="when">10/2023 to today, Munich, remote</div><h3>Audi</h3><h4>Application Architect</h4>
+<p><b>Audi active coach:</b> a digital wellbeing service released for Audi drivers, with breathing, relaxation and focus content, and heart-rate patterns from a connected smartwatch.</p>
+<p>Responsible for architecture and development of the in-car Android application. Built a reusable UI component library and a Gemini proof of concept for an autonomous-driving assistant. Leading a team of up to 7.</p>
+<p class="tech">Android Automotive, Kotlin, Compose, Kotlin Multiplatform, Ktor, Retrofit, Room, Koin, Hilt, Coroutines, Android Services, Gemini, Firebase, Google Services, Adobe Analytics</p></div>
+<div><svg class="pic" id="calm" viewBox="0 0 640 400" role="img" aria-label="A car cockpit with a breathing exercise on its display">
+<path d="M0 338Q170 268 640 292V400H0Z" fill="#8f8979"/><path d="M0 338Q170 268 640 292" fill="none" stroke="#141413" stroke-width="3"/>
+<rect x="250" y="24" width="372" height="268" rx="20" fill="#141413"/><rect x="418" y="290" width="36" height="24" fill="#141413"/>
+<circle id="halo" cx="436" cy="150" r="60" fill="#3a3934"/><circle id="air" cx="436" cy="150" r="50" fill="#e3dfd4"/>
+<circle cx="436" cy="150" r="112" fill="none" stroke="#3a3934" stroke-width="4"/><circle id="ring" cx="436" cy="150" r="112" fill="none" stroke="#e3dfd4" stroke-width="4" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 436 150)"/>
+<text id="count" x="436" y="162" text-anchor="middle" style="font:400 38px Tinos,serif;fill:#141413">4</text>
+<g fill="none" stroke="#141413"><circle cx="136" cy="334" r="122" stroke-width="24"/><path d="M24 322H100M172 322H248M136 370V450" stroke-width="22"/></g><circle cx="136" cy="334" r="42" fill="#141413"/></svg>
+<div class="say"><span id="breath" class="cue">Breathe in</span><button class="btn" id="calmgo" aria-pressed="false">Pause</button></div></div></div></article>
+
+<article class="sheet pal"><div class="in"><div>
+<div class="when">06/2020 to 10/2023, Munich, remote</div><h3>ryd</h3><h4>Lead Software Developer</h4>
+<p>Mobile payment without cash or a traditional checkout, plus account top‑up. Today over 500,000 installs on Google Play.</p>
+<p>At ThinxNet, led Android development and was responsible for the Kotlin Multiplatform SDK behind payment and top‑up. Led a team of 3, at times plus 2 iOS developers.</p>
+<p class="tech">Android, Kotlin, Java, Swift, Compose, Kotlin Multiplatform, Ktor, Koin, Dagger, Bitrise, Firebase, Google Services, Adobe Analytics</p></div>
+<div><svg class="pic" id="fuel" viewBox="0 0 640 400" role="img" aria-label="A car at a fuel pump, paid from a phone">
+<rect y="346" width="640" height="54" fill="#b9b3a5"/><path d="M0 346H640" stroke="#141413" stroke-width="3"/>
+<path d="M440 20H640V52H440Z" fill="#b9b3a5"/><rect x="600" y="52" width="16" height="294" fill="#b9b3a5"/>
+<rect x="484" y="120" width="96" height="226" rx="8" fill="#141413"/><rect x="496" y="134" width="72" height="66" fill="#faf9f6"/>
+<text id="eur" x="562" y="162" text-anchor="end" class="d">0.00 €</text><text id="lit" x="562" y="188" text-anchor="end" class="d s">0.0 l</text>
+<path id="hose" d="M484 250C440 250 452 330 420 322S404 268 384 270" fill="none" stroke="#141413" stroke-width="7"/><path id="flow" d="M484 250C440 250 452 330 420 322S404 268 384 270" fill="none" stroke="#b9b3a5" stroke-width="3" stroke-dasharray="8 12" opacity="0"/>
+<g id="car"><path d="M52 318V276Q54 256 84 252L128 246L176 204Q186 196 202 196H296Q312 196 322 206L356 246L388 254Q402 258 402 276V318Q402 326 392 326H62Q52 326 52 318Z" fill="#141413"/><path d="M148 246L186 213Q192 208 202 208H234V246ZM246 208H292Q304 208 310 215L336 246H246Z" fill="#e3dfd4"/><path d="M52 284H74" stroke="#faf9f6" stroke-width="7"/>
+<circle cx="126" cy="326" r="31" fill="#141413" stroke="#e3dfd4" stroke-width="5"/><circle cx="126" cy="326" r="11" fill="#e3dfd4"/><circle cx="328" cy="326" r="31" fill="#141413" stroke="#e3dfd4" stroke-width="5"/><circle cx="328" cy="326" r="11" fill="#e3dfd4"/></g>
+<g><rect x="196" y="14" width="104" height="170" rx="14" fill="#141413"/><rect x="204" y="26" width="88" height="146" rx="6" fill="#faf9f6"/><text x="248" y="54" text-anchor="middle" class="d s">Pump 3</text><text id="due" x="248" y="86" text-anchor="middle" class="d">0.00 €</text>
+<rect id="payb" x="214" y="128" width="68" height="32" fill="#b9b3a5"/><text id="payt" x="248" y="149" text-anchor="middle" class="d s">Pay</text><path id="ok" d="M228 112L242 126L270 96" fill="none" stroke="#141413" stroke-width="6" opacity="0"/></g></svg>
+<div class="say"><span id="fuelsay" aria-live="polite">Try it: fill up and pay without leaving the car.</span><button class="btn" id="fuelgo">Fill up</button></div></div></div></article>
+
+<article class="sheet blk"><div class="in"><div>
+<div class="when">08/2016 to 06/2020, Coburg, hybrid</div><h3>HUK</h3><h4>Lead Software Developer</h4>
+<p>At HUK-COBURG from 04/2018, led a team of 5 and the development of the car-insurance app “HUK Mein Auto”, today over 1 million installs on Google Play. Contributed to the digital health app and Xamarin projects.</p>
+<p>Before that, software developer: worked in application testing and developed an internal Android application for test documentation.</p>
+<p class="tech">Android, Kotlin, Java, Xamarin, Clean Architecture, Dagger, Retrofit, Firebase, Google Services, Adobe Analytics</p></div>
+<div><svg class="pic" id="drive" viewBox="0 0 640 400" role="img" aria-label="A car on a winding road, seen from above, with a driving score">
+<rect width="640" height="400" fill="#24231f"/><path id="road" fill="none" stroke="#5c5952" stroke-width="128"/><path id="edge" fill="none" stroke="#141413" stroke-width="116"/><path id="mid" fill="none" stroke="#b9b3a5" stroke-width="4" stroke-dasharray="22 22"/>
+<g id="mycar"><rect x="-19" y="-34" width="38" height="68" rx="11" fill="#faf9f6"/><path d="M-14-13Q0-21 14-13L12 0H-12ZM-12 18H12L14 26Q0 31-14 26Z" fill="#141413"/><path d="M-15-33H-7M7-33H15" stroke="#b9b3a5" stroke-width="4"/></g>
+<text id="score" x="24" y="72" style="font:400 62px Tinos,serif;fill:#faf9f6">100</text><text x="26" y="98">Driving score</text></svg>
+<div class="say"><span id="drivesay">Steer with the mouse or the slider.</span><input type="range" id="steer" min="60" max="580" value="320" aria-label="Steer the car"></div></div></div></article>
+</section>
+
+<style>
+#practice{position:relative;background:var(--bg);padding:clamp(56px,7vw,110px) var(--g);border-top:1px solid var(--ink)}
+#practice>p{max-width:56ch;color:var(--soft);margin:14px 0 30px}
+#tl{display:grid;gap:4px;margin-bottom:34px}.row{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:18px;align-items:center;transition:opacity .35s}.row b{font:700 15px/1.3 var(--sans)}.row small{display:block;font:400 14px/1.35 var(--sans);color:var(--soft)}
+.bar{position:relative;height:44px;border-left:1px solid var(--line)}.bar i{position:absolute;top:9px;height:26px;background:var(--ink);min-width:6px;transform-origin:0 50%;transition:background .35s}
+.axis{position:relative;height:24px;font:400 14px var(--sans);color:var(--soft)}.axis span{position:absolute;transform:translateX(-50%)}
+#tl.f .row:not(.hit){opacity:.28}#tl.f .hit i{background:var(--sand)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px clamp(20px,3vw,48px)}.sk h3{font:700 16px var(--sans);margin-bottom:10px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch button,.ch span{font:400 15px/1.2 var(--sans);padding:0 13px;min-height:44px;display:inline-flex;align-items:center;border:1px solid var(--line);background:none;color:inherit}.ch button{cursor:pointer;border-color:var(--ink);transition:background .2s,color .2s}.ch button:hover,.ch button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.ch span{color:var(--soft);border-color:transparent;padding:0 6px}
+#tell{position:sticky;top:52px;z-index:2;background:var(--bg);padding:12px 0;margin:0 0 14px;font:italic 22px/1.3 var(--serif)}
+.old{border-top:1px solid var(--line);margin-top:56px;padding-top:26px}.old h3{font:italic 400 24px/1.2 var(--serif);margin:4px 0 8px}.old p{color:var(--soft)}.old .when{color:var(--soft)}
+@media(max-width:820px){.old{grid-template-columns:1fr}}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:2px}.bar{height:26px;margin-bottom:10px}.bar i{top:2px;height:18px}.axis{margin-top:4px}}
+#practice :focus-visible,#facts :focus-visible{outline-color:var(--ink);box-shadow:none}
+</style>
+<section id="practice">
+<h2>The foundations behind the work.</h2>
+<p>Pick a framed skill to see in which jobs I used it.</p>
+<div><div id="tell" aria-live="polite">Thirteen years, eight roles.</div>
+<div id="tl"></div><div class="sk" id="sk"></div></div>
+<div class="three old"><div><div class="when">10/2015 to 08/2016, Dell Software, remote</div><h3>Software Solutions Consultant</h3><p>Adapted Dell One Identity Manager to customer-specific requirements, developed an internal Android migration helper and supported customers across EMEA.</p></div>
+<div><div class="when">07/2014 to 09/2015, ecsec, Michelau</div><h3>IT Consultant</h3><p>Developed web services, web applications and Android mobile applications for Open eCard, a platform for digital identity and electronic identification.</p></div>
+<div><div class="when">12/2013 to 05/2014, Fraunhofer IIS, Coburg</div><h3>Research Assistant</h3><p>Implemented parts of a distributed knee-rehabilitation system, including web services, Android software and wearable prototypes with Arduino and sensors.</p></div></div>
+<div class="three old"><div><div class="when">2012 to 2013, grade 1.7</div><h3>M.Sc. Computer Science</h3><p>University of Applied Sciences Coburg. Thesis on wireless recording of body movements.</p></div>
+<div><div class="when">2008 to 2012, grade 1.3</div><h3>B.Sc. Computer Science</h3><p>University of Applied Sciences Coburg. Thesis on an agent monitoring system for mobile awiloc® technology.</p></div>
+<div><div class="when">Languages</div><h3>German and English</h3><p>German native, English fluent.</p></div></div>
+</section>
+
+<style>
+#contact{position:relative;background:var(--sand);color:#141413;padding:clamp(64px,9vw,150px) var(--g) 28px}
+#contact blockquote{margin:0;font:italic clamp(28px,4.4vw,66px)/1.16 var(--serif);letter-spacing:-.01em;max-width:22em}
+#contact blockquote span{transition:color .5s}
+.go{display:flex;flex-wrap:wrap;gap:8px 34px;margin:clamp(34px,5vw,70px) 0 clamp(50px,8vw,120px);align-items:center}.go a{font:400 clamp(19px,2vw,27px)/1.3 var(--serif);padding:9px 0;text-underline-offset:6px;overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid;padding-top:14px;font:400 14px var(--sans)}
+</style>
+<section id="contact" aria-label="Contact">
+<blockquote id="quote">“I like complex problems, clear architecture and staying hands‑on. I take responsibility beyond the diagram, through implementation, delivery and the people building the product.”</blockquote>
+<div class="go"><a href="#contact" class="mail">Email</a><a href="https://github.com/cbgm">GitHub</a><a href="https://www.linkedin.com/in/christian-b-a204b223b">LinkedIn</a></div>
+<footer><span>Christian Bergmann</span><a href="#cover">Back to the cover</a></footer>
+</section>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// cover: name and portrait move in separate layers
+const mast=$('#mast'),me=$('#me'),sheets=$$('.sheet'),folio=$('#folio'),work=$('#work'),prac=$('#practice'),cover=$('#cover'),nav=$('nav');
+let px=0,tick=0;
+const words=(q=>{const w=q.textContent.split(' ');q.textContent='';return w.map((x,i)=>{const s=document.createElement('span');s.textContent=x;q.append(s,i<w.length-1?' ':'');return s})})($('#quote'));
+const paint=()=>{tick=0;const h=innerHeight;
+  folio.textContent='Plate '+(prac.getBoundingClientRect().top<h/2?'III':work.getBoundingClientRect().top<h/2?'II':'I')+' / III';
+  nav.classList.toggle('on',scrollY>24);
+  if(calm)return;
+  const y=scrollY;
+  if(y<cover.offsetHeight){mast.style.transform=`translate(${-px*10}px,${y*.22}px)`;me.style.transform=`translateX(${px*12}px) scale(${1.012+y*.00012})`}
+  sheets.forEach((s,i)=>{const n=sheets[i+1];if(!n||getComputedStyle(s).position!=='sticky')return s.firstElementChild.style.transform='';
+    const k=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/h));s.firstElementChild.style.transform=k?`translateY(${-k*50}px) scale(${1-k*.07})`:''});
+  const r=$('#quote').getBoundingClientRect(),p=(h*.95-r.top)/(h*.6);words.forEach((w,i)=>w.style.color=p*words.length>i?'':'#5a564b')};
+const fit=()=>sheets.forEach(s=>s.style.top=Math.min(0,innerHeight-s.offsetHeight)+'px'),ask=()=>{tick||(tick=requestAnimationFrame(paint))};
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',()=>{fit();ask()});fit();document.fonts?.ready.then(fit);
+cover.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){px=e.clientX/innerWidth-.5;ask()}});
+me.addEventListener('animationend',()=>{me.style.animation='none';ask()});paint();
+// numbers count up when they come into view
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const n=+e.target.dataset.n,p=e.target.textContent.endsWith('+')?'+':'',t0=performance.now();
+  const f=t=>{const k=Math.min(1,(t-t0)/900);e.target.textContent=Math.round(n*(1-(1-k)**3))+p;k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
+if(!calm)$$('.num').forEach(n=>cio.observe(n));
+// Sparrow network: shortest way through the nodes that are up
+const N=[[150,90],[140,320],[285,190],[300,60],[310,350],[430,130],[440,290],[505,60],[510,365]],A=[44,215],B=[596,215],P=[A,...N,B],last=P.length-1;
+const E=[[0,1],[0,2],[1,3],[2,3],[1,4],[2,5],[3,6],[3,7],[4,6],[5,7],[4,8],[6,8],[7,9],[5,9],[6,7],[6,10],[7,10],[8,10],[9,10]];
+const svg=$('#net'),ns=(t,a,p=svg)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const L=E.map(([a,b])=>ns('line',{x1:P[a][0],y1:P[a][1],x2:P[b][0],y2:P[b][1]})),down=new Set;let way=[],pos=0;
+const G=N.map((p,i)=>{const g=ns('g',{class:'n',tabindex:0,role:'button','aria-label':'Node '+(i+1),'aria-pressed':'false'});ns('circle',{cx:p[0],cy:p[1],r:15},g);ns('circle',{cx:p[0],cy:p[1],r:34,class:'hit'},g);
+  const go=()=>{down.has(i+1)?down.delete(i+1):down.add(i+1);route(true)};g.addEventListener('click',go);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});return g});
+for(const [p,t] of[[A,'You'],[B,'Friend']]){ns('rect',{x:p[0]-17,y:p[1]-30,width:34,height:60,rx:6,fill:'#f1eee6'});ns('rect',{x:p[0]-12,y:p[1]-23,width:24,height:42,fill:'#141413'});ns('text',{x:p[0],y:p[1]+52,'text-anchor':'middle'}).textContent=t}
+const dot=ns('g',{});ns('rect',{x:-13,y:-9,width:26,height:18,fill:'#faf9f6',stroke:'#141413','stroke-width':2},dot);ns('path',{d:'M-13-9L0 3L13-9',fill:'none',stroke:'#141413','stroke-width':2},dot);dot.style.pointerEvents='none';
+function route(told){const from={0:-1},q=[0];while(q.length){const c=q.shift();for(const [a,b] of E){const n=a===c?b:b===c?a:-1;if(n<0||n in from||down.has(n))continue;from[n]=c;q.push(n)}}
+  way=[];if(last in from)for(let c=last;c>=0;c=from[c])way.unshift(c);pos=0;
+  G.forEach((g,i)=>{const o=down.has(i+1);g.setAttribute('class','n'+(o?' off':way.includes(i+1)?' on':''));g.setAttribute('aria-pressed',o)});
+  L.forEach((l,i)=>{const[a,b]=E[i],k=way.indexOf(a),m=way.indexOf(b);l.setAttribute('class',down.has(a)||down.has(b)?'off':k>=0&&m>=0&&Math.abs(k-m)===1?'on':'')});
+  dot.style.display=way.length?'':'none';if(way.length)put();
+  if(told)$('#say').textContent=!way.length?'No way through. Restore a node.':down.size?`${down.size} offline. The message now takes ${way.length-2} nodes.`:'All nodes are up.'}
+function put(){const i=Math.min(way.length-2,Math.floor(pos)),k=Math.min(1,pos-i),a=P[way[i]],b=P[way[i+1]],s=k*k*(3-2*k);dot.setAttribute('transform',`translate(${a[0]+(b[0]-a[0])*s},${a[1]+(b[1]-a[1])*s})`)}
+$('#reset').addEventListener('click',()=>{down.clear();route(true)});route();
+// one animation loop per picture, running only while it is on screen
+const loop=(el,f)=>{let seen=false,t0=0;const go=t=>{if(!seen)return;f(Math.max(0,Math.min(50,t-t0)));t0=t;requestAnimationFrame(go)};
+  const o=new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!seen){seen=true;t0=performance.now();requestAnimationFrame(go)}else if(!v)seen=false});o.observe(el)};
+if(calm){pos=1;put()}else loop(svg,dt=>{if(!way.length)return;pos+=dt/800;if(pos>way.length-.4)pos=0;put()});
+// Audi: breathe in for 4 seconds, out for 6
+{let on=!calm,t=0,cue='';const b=$('#calmgo'),IN=4,ALL=10,draw=()=>{const s=t/1000%ALL,i=s<IN,k=i?s/IN:1-(s-IN)/(ALL-IN),e=k*k*(3-2*k);
+  $('#air').setAttribute('r',40+e*58);$('#halo').setAttribute('r',52+e*56);$('#ring').setAttribute('stroke-dasharray',`${s/ALL*100} 100`);$('#count').textContent=Math.ceil(i?IN-s:ALL-s)||1;
+  const c=i?'Breathe in':'Breathe out';if(c!==cue)$('#breath').textContent=cue=c};
+ const lab=()=>{b.textContent=on?'Pause':'Start';b.setAttribute('aria-pressed',!on)};b.addEventListener('click',()=>{on=!on;lab()});lab();draw();loop($('#calm'),dt=>{if(on){t+=dt;draw()}})}
+// ryd: fill up, pay on the phone, drive off
+{let st=0,v=0,x=0,dash=0;const b=$('#fuelgo'),say=$('#fuelsay'),car=$('#car'),END=48.6,show=()=>{const e=v.toFixed(2)+' €';$('#eur').textContent=e;$('#due').textContent=e;$('#lit').textContent=(v/1.8).toFixed(1)+' l'};
+ const set=(n,l,t)=>{st=n;b.textContent=l;b.disabled=n===1||n===3;say.textContent=t;$('#flow').setAttribute('opacity',n===1?1:0);$('#payb').setAttribute('fill',n===2?'#141413':'#b9b3a5');$('#payt').style.fill=n===2?'#faf9f6':'#141413';$('#payt').textContent=n>2?'Paid':'Pay';$('#ok').setAttribute('opacity',n>2?1:0);$('#hose').style.opacity=n>2?0:1};
+ const paid=()=>{set(3,'Paid','Paid. No queue at the checkout.');if(calm)set(4,'Again','Paid. No queue at the checkout.')};
+ b.addEventListener('click',()=>{if(st===0){set(1,'Filling','Filling up.');if(calm){v=END;show();set(2,'Pay now','Tank is full. Pay from the car.')}}else if(st===2)paid();else if(st===4){v=0;x=0;show();car.setAttribute('transform','');set(0,'Fill up','Try it: fill up and pay without leaving the car.')}});
+ loop($('#fuel'),dt=>{if(st===1){v=Math.min(END,v+dt*.019);dash-=dt*.06;$('#flow').setAttribute('stroke-dashoffset',dash);show();if(v>=END)set(2,'Pay now','Tank is full. Pay from the car.')}
+  if(st===3){x+=dt*(.03+x*.0024);car.setAttribute('transform',`translate(${-x},0)`);if(x>460)set(4,'Again','Paid. No queue at the checkout.')}})}
+// HUK: stay on the road and steer smoothly
+{const el=$('#drive'),sl=$('#steer'),say=$('#drivesay'),Y=318;let d=0,cx=320,vx=0,want=320,own=0,sc=100,msg='';
+ const mid=y=>{const u=(d+400-y)/1000;return 320+118*Math.sin(u*3.1)+52*Math.sin(u*7.3+1)};
+ const draw=()=>{let p='';for(let y=-20;y<=420;y+=20)p+=(p?'L':'M')+mid(y).toFixed(1)+' '+y;for(const q of['#road','#edge','#mid'])$(q).setAttribute('d',p);$('#mid').setAttribute('stroke-dashoffset',(-d%44).toFixed(1));$('#mycar').setAttribute('transform',`translate(${cx},${Y}) rotate(${Math.max(-32,Math.min(32,vx*95))})`);$('#score').textContent=Math.round(sc)};
+ const take=v=>{want=Math.max(60,Math.min(580,v));own=5000};
+ el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();take((e.clientX-r.left)/r.width*640);sl.value=want});sl.addEventListener('input',()=>take(+sl.value));
+ cx=mid(Y);draw();
+ loop(el,dt=>{if(!dt||(calm&&own<=0))return;d+=dt*.17;own-=dt;if(own<=0){want=mid(Y-34);sl.value=want}
+  const nv=(want-cx)*.007,j=Math.abs(nv-vx);vx=nv;cx+=vx*dt;const off=Math.max(0,Math.abs(cx-mid(Y))-30);
+  const goal=Math.max(0,100-off*1.1-Math.min(60,j*260));sc+=(goal-sc)*Math.min(1,dt*(goal<sc?.0022:.0009));
+  const m=own<=0?'Steer with the mouse or the slider.':off>30?'Off the road.':sc>88?'Smooth driving.':'A little calmer.';if(m!==msg)say.textContent=msg=m;draw()})}
+// timeline and skills
+const now=2027,J=[['Sparrow','Founder & Developer',2025.92,now,'Kotlin,Kotlin Multiplatform,Compose Multiplatform,Room,Ktor,Koin,Coroutines,libsodium,Docker,PostgreSQL,Redis,GitHub Actions,detekt,Classifier training,On-device embeddings,Semantic search,Whisper,ML Kit,Claude with custom skills'],
+['Audi Business Innovation','Application Architect',2023.75,now,'Android,Android Automotive,Kotlin,Compose,Kotlin Multiplatform,Ktor,Retrofit,Room,Koin,Hilt,Coroutines,Gemini,Firebase,Google Services,Adobe Analytics'],
+['ryd','Lead Software Developer',2020.42,2023.83,'Android,Kotlin,Java,Swift,Compose,Kotlin Multiplatform,Ktor,Koin,Dagger,Bitrise,Firebase,Google Services,Adobe Analytics'],
+['HUK-COBURG, lead','Lead Software Developer',2018.25,2020.5,'Android,Kotlin,Java,Xamarin,Clean Architecture,Dagger,Retrofit,Firebase,Google Services,Adobe Analytics'],
+['HUK-COBURG','Software Developer',2016.58,2018.25,'Android'],['Dell Software','Software Solutions Consultant',2015.75,2016.67,'Android'],['ecsec','IT Consultant',2014.5,2015.75,'Android'],['Fraunhofer IIS','Research Assistant',2013.92,2014.42,'Android']].map(j=>({n:j[0],r:j[1],a:j[2],b:j[3],t:j[4].split(',')}));
+const lo=2013.5,at=y=>(y-lo)/(now-lo)*100,tl=$('#tl');
+tl.innerHTML=J.map(j=>`<div class="row"><div><b>${j.n}</b><small>${j.r.replace('&','&amp;')}</small></div><div class="bar"><i style="left:${at(j.a)}%;width:${at(j.b)-at(j.a)}%"></i></div></div>`).join('')+`<div class="row"><div></div><div class="axis">${[2014,2017,2020,2023,2026].map(y=>`<span style="left:${at(y)}%">${y}</span>`).join('')}</div></div>`;
+const K={'Mobile and cross-platform':'Kotlin,Java,Swift,Android,Android Automotive,Compose,Kotlin Multiplatform,Compose Multiplatform,Xamarin','Libraries and data':'Ktor,Retrofit,GraphQL,Room,Koin,Hilt,Dagger,Coroutines,ReactiveX,Google Services,libsodium','Architecture and quality':'Clean Code,Clean Architecture,MVVM,MVI,JUnit,Mockito,Espresso,Lint,detekt,LeakCanary','Platforms and delivery':'Docker,PostgreSQL,Redis,Firebase,Adobe Analytics,GitHub Actions,Bitrise,Jira,Confluence,Agile','AI':'Classifier training,On-device embeddings,Semantic search,Whisper,ML Kit,Gemini,Copilot code reviews,Claude with custom skills','Leadership':'Team leadership,Mentoring,Transparent communication,Teamwork,Quality-driven development'};
+$('#sk').innerHTML=Object.entries(K).map(([h,v])=>`<div><h3>${h}</h3><div class="ch">${v.split(',').map(s=>J.some(j=>j.t.includes(s))?`<button aria-pressed="false">${s}</button>`:`<span>${s}</span>`).join('')}</div></div>`).join('');
+const rows=$$('#tl .row'),tell=$('#tell'),start=tell.textContent;
+$('#sk').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true',s=b.textContent;
+  $$('#sk button').forEach(x=>x.setAttribute('aria-pressed',x===b&&on));tl.classList.toggle('f',on);const h=J.filter(j=>j.t.includes(s));
+  rows.forEach((r,i)=>r.classList.toggle('hit',!J[i]||(on&&J[i].t.includes(s))));tell.textContent=on?`${s}: ${h.map(j=>j.n).join('; ')}`:start;});
+if(!calm){const bio=new IntersectionObserver(e=>{if(e[0].isIntersecting){bio.disconnect();$$('.bar i').forEach((i,k)=>i.animate([{transform:'scaleX(0)'},{transform:'none'}],{duration:800,delay:(7-k)*70,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}))}},{threshold:.15});bio.observe(tl)}
+// the address is put together here, so it is not written out on the page
+$$('.mail').forEach(a=>a.href='mailto:'+['christian.bergmann','kunstadt.de'].join('@'));
+}
+</script>
+</body></html>
