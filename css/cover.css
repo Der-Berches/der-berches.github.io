@@ -1,0 +1,121 @@
+header {
+  position: relative;
+  background: var(--sand);
+}
+#cover {
+  --fs: 23.4vw;
+  --top: clamp(96px, 7.9vw, 116px);
+  --pw: min(57vw, 600px, max(58vh, 400px));
+  --pt: calc(var(--top) + var(--fs) * 0.615);
+  position: relative;
+  background: var(--sand);
+  color: #141413;
+  overflow: hidden;
+  height: calc(var(--pt) + var(--pw) * 1.085);
+}
+#cover h1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  font-weight: 400;
+}
+#cover i {
+  position: absolute;
+  top: 58px;
+  left: calc(var(--g) + 4px);
+  font-size: clamp(26px, 4.4vw, 60px);
+  line-height: 1;
+}
+#cover b {
+  position: absolute;
+  top: var(--top);
+  left: calc(var(--g) - 0.035em);
+  font: 400 var(--fs)/0.8 var(--serif);
+  letter-spacing: -0.045em;
+  color: #faf9f6;
+  white-space: nowrap;
+  will-change: transform;
+}
+#cover b span {
+  display: inline-block;
+  animation: up 1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  animation-delay: calc(var(--i) * 55ms);
+}
+@keyframes up {
+  from {
+    transform: translateY(0.42em);
+  }
+}
+#me {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: var(--pw);
+  height: auto;
+  display: block;
+  transform-origin: 60% 100%;
+  will-change: transform;
+  animation: in 1.2s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+@keyframes in {
+  from {
+    transform: translateY(9%);
+  }
+}
+#intro {
+  position: absolute;
+  left: var(--g);
+  bottom: 34px;
+  width: min(34vw, 410px);
+  display: grid;
+  gap: 18px;
+}
+#intro strong {
+  font: 700 15px/1.6 var(--sans);
+  padding-bottom: 14px;
+  border-bottom: 1px solid;
+  width: max-content;
+  max-width: 100%;
+}
+#intro q {
+  font: italic clamp(19px, 2.05vw, 29px)/1.32 var(--serif);
+}
+.ic {
+  display: flex;
+  gap: 6px;
+  margin-left: -11px;
+}
+.ic a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  transition: transform 0.25s;
+}
+.ic a:hover {
+  transform: translateY(-4px);
+}
+.ic img {
+  width: 22px;
+  height: 22px;
+}
+@media (max-width: 760px) {
+  #cover {
+    --pw: min(92vw, 460px);
+    --top: 96px;
+  }
+  #cover i {
+    top: 62px;
+  }
+  #intro {
+    position: static;
+    width: auto;
+    background: var(--sand);
+    color: #141413;
+    padding: 26px var(--g) 28px;
+  }
+  #intro q {
+    font-size: 23px;
+  }
+}

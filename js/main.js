@@ -1,0 +1,21 @@
+import { initLanguage } from './i18n.js';
+import { initNavigation } from './sections/navigation.js';
+import { initCover } from './sections/cover.js';
+import { initWork } from './sections/work.js';
+import { initPractice } from './sections/practice.js';
+import { initContact } from './sections/contact.js';
+import { initSparrowNetwork } from './pictures/sparrow-network.js';
+import { initBreathing } from './pictures/breathing.js';
+import { initFuelPump } from './pictures/fuel-pump.js';
+import { initDriving } from './pictures/driving.js';
+
+initLanguage();
+initNavigation();
+initCover();
+initSparrowNetwork();
+initBreathing();
+initFuelPump();
+initDriving();
+initWork();
+initPractice();
+initContact();
