@@ -25,7 +25,7 @@ export default {
   'sparrow.product':
     'Ein Messenger mit Fokus auf Privatsphäre: Ende-zu-Ende-verschlüsselte Gespräche, ohne von einem zentralen Anbieter abhängig zu sein.',
   'sparrow.work':
-    'Ich entwerfe und entwickle das gesamte Produkt: dezentrale Identität, sichere Zustellung von Nachrichten sowie das Finden von Community-Nodes und den Wechsel bei Ausfällen. Dazu ein selbst trainierter Klassifikator, der direkt auf dem Gerät vor riskanten Nachrichten warnt. Öffentliche Beta veröffentlicht.',
+    'Ich entwerfe und entwickle das gesamte Produkt: dezentrale Identität, sichere Zustellung von Nachrichten sowie das Finden von Community-Nodes und den Wechsel bei Ausfällen. Dazu ein selbst trainierter Klassifikator, der direkt auf dem Gerät vor riskanten Nachrichten warnt. Eine öffentliche Beta ist verfügbar.',
   'sparrow.link': 'Sparrow auf GitHub',
   'sparrow.picture': 'Vereinfachtes Nachrichtennetz. Wähle einen Node aus, um ihn abzuschalten.',
   'sparrow.reset': 'Alle Nodes einschalten',
@@ -119,7 +119,7 @@ export default {
   'languages.text': 'Deutsch als Muttersprache, Englisch fließend.',
 
   'contact.quote':
-    '„Ich mag komplexe Probleme, klare Architektur und die Arbeit am Code. Ich übernehme Verantwortung über das Diagramm hinaus: für Umsetzung, Auslieferung und die Menschen, die das Produkt bauen.“',
+    '„Ich mag komplexe Probleme, klare Architektur und die Arbeit am Code. Meine Verantwortung endet nicht beim Entwurf: Ich kümmere mich auch um Umsetzung, Auslieferung und die Menschen, die das Produkt bauen.“',
   'contact.mail': 'E-Mail',
   'contact.back': 'Zurück zum Titel',
 };
